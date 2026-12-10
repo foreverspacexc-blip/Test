@@ -543,43 +543,8 @@ local function createHub(name, icon, accent, description, tag, executeFunc)
 end
 
 -- ══════════════════════════════════════════════
---  HUB ENTRIES  (original 4 + Ethereal added)
+--  HUB ENTRIES
 -- ══════════════════════════════════════════════
-createHub(
-    "INVIS HUB V1", "⚡", T.Red,
-    "Massive feature packed with rich utilities",
-    "🎁 FEATURE RICH  •  BASIC PARRY",
-    function()
-        loadstring(game:HttpGet("https://raw.githubusercontent.com/foreverspacexc-blip/Test/refs/heads/main/INVISOnly.txt"))()
-    end
-)
-
-createHub(
-    "INVIS HUB V2", "🔥", T.Gold,
-    "Optimized manual spam with balanced parry",
-    "🎄 MANUAL SPAM  •  STABLE PARRY",
-    function()
-        loadstring(game:HttpGet("https://raw.githubusercontent.com/foreverspacexc-blip/INVISHUB/refs/heads/main/gui.txt"))()
-    end
-)
-
-createHub(
-    "ILLUSION HUB", "👁", T.Green,
-    "Elite auto parry with essential blade ball tools",
-    "Normal  •  :)",
-    function()
-        loadstring(game:HttpGet("https://raw.githubusercontent.com/foreverspacexc-blip/OTHERHUB/refs/heads/main/endless_hub.txt"))()
-    end
-)
-
-createHub(
-    "ILLUSION V2", "👁", Color3.fromRGB(100, 220, 140),
-    "Best free script ever, paid-level parry",
-    "❄ PAID SCRIPT AP  • Cool Gui",
-    function()
-        loadstring(game:HttpGet("https://raw.githubusercontent.com/foreverspacexc-blip/Test/refs/heads/main/illusion_hub_v2.txt"))()
-    end
-)
 
 createHub(
     "ETHEREAL HUB", "✨", T.Ice,
@@ -603,20 +568,11 @@ createHub(
 )
 
 createHub(
-    "STELLAR HUB", "🌌", Color3.fromRGB(170, 120, 255),
-    "Stellar hub — additional Blade Ball tools",
-    "✦ STELLAR  •  HUB",
+    "INVIS Reborn soon...", "✨", T.Ice,
+    "coming soon...",
+    "🇨🇳 INVIS  •  Secret BEST",
     function()
-        loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/f7388eab91b827b35ecd1785c9261fb8c6249fa5d53780948ab1ffac8ab9c91b/download"))()
-    end
-)
-
-createHub(
-    "APEX HUB", "◆", Color3.fromRGB(255, 145, 65),
-    "Apex hub — additional Blade Ball tools",
-    "◆ APEX  •  HUB",
-    function()
-        loadstring(game:HttpGet("https://pastefy.app/A7j3IaFL/raw"))()
+       warn("wait 1 mounth lol I'm busy")
     end
 )
 
