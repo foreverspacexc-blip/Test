@@ -563,7 +563,7 @@ createHub(
     "Eryndor hub — auto parry and utilities",
     "⚡ ERYNDOR  •  HUB",
     function()
-        loadstring(game:HttpGet("https://github.com/foreverspacexc-blip/Roblox/raw/refs/heads/main/EryndorBest.lua"))()
+        loadstring(game:HttpGet("https://github.com/foreverspacexc-blip/Roblox/raw/refs/heads/main/EryndorWow.lua"))()
     end
 )
 
